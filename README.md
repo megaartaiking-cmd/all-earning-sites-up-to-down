@@ -40,3 +40,21 @@ Listing a site here does not guarantee income. Before creating an account or doi
 - [ ] Read recent independent reviews and look for repeated complaints about withheld payments or accounts closed without explanation.
 - [ ] Verify you are on the platform's real domain before entering a password or payment details, and turn on two-factor authentication where available.
 - [ ] Start with a small task or listing, reach the first payout, and only then invest more time.
+
+## Track your first payout properly
+
+The first payout is the real test of any site above — and the moment to start keeping records, while the amounts are still small enough to learn on. One simple table is enough:
+
+| Date | Site | What it was for | Gross | Fees | Received | Paid to |
+|---|---|---|---|---|---|---|
+| 2026-12-15 | Fiverr | Logo gig | 25.00 | 5.00 commission | 20.00 | Bank transfer |
+| 2026-12-28 | Gumroad | Template pack sale | 12.00 | 1.20 platform fee | 10.80 | PayPal |
+
+Record the gross amount and the fees separately, not just what landed — a site that looks generous can quietly take a fifth in commission and withdrawal charges, and you only see that when both numbers sit side by side.
+
+Three habits that save pain later:
+
+- **Note the minimum payout threshold** for each site next to its row, so a balance sitting below the threshold does not look like missing money.
+- **Screenshot or download the payout statement** the day it arrives; dashboards change, and old statements are hard to recover.
+- **Keep the table even when amounts grow.** Online income is still income — clean records make tax time, loan applications, and spotting a short payment far easier than reconstructing a year from bank messages.
+
